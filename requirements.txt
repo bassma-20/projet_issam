@@ -1,6 +1,11 @@
 pandas
 numpy
+scipy
 sqlalchemy
 psycopg2-binary
+psycopg[binary]
+matplotlib
 scikit-learn
+joblib
 jupyter
+pytest
