@@ -1,0 +1,8 @@
+-r ../requirements.txt
+fastapi
+uvicorn
+streamlit
+plotly
+requests
+httpx
+pytest

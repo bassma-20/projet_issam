@@ -3,3 +3,43 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 *.csv
+.venv_shopmind/
+/modeles/recommandation/
+/brut/
+.pytest_cache/
+.env.*
+!.env.example
+
+# Configurations locales susceptibles de contenir des identifiants
+.pgpass
+pgpass.conf
+.pg_service.conf
+pg_service.conf
+.netrc
+_netrc
+credentials.json
+/.aws/credentials
+/.codex/auth.json
+
+# Clés privées et conteneurs de clés
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+
+# Sauvegardes de bases de données
+/backups/
+/sauvegardes/
+*.backup
+*.dump
+*.sql.gz
+*.sql.bz2
+*.sql.xz
+backup*.sql
+dump.sql
+sauvegarde*.sql
